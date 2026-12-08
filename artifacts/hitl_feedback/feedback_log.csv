@@ -1,0 +1,10 @@
+timestamp,image_path,predicted_class,corrected_class
+2026-12-09T01:59:55,artifacts\hitl_feedback\Tomato___Late_blight\20261209_015955_930677.jpg,Strawberry___Leaf_scorch,Tomato___Late_blight
+2026-12-09T02:00:08,artifacts\hitl_feedback\Tomato___Late_blight\20261209_020008_25632a.jpg,Strawberry___Leaf_scorch,Tomato___Late_blight
+2026-12-09T02:00:20,artifacts\hitl_feedback\Tomato___Late_blight\20261209_020020_b76849.jpg,Strawberry___Leaf_scorch,Tomato___Late_blight
+2026-12-09T02:20:03,artifacts\hitl_feedback\Strawberry___Leaf_scorch\20261209_022003_5088f9.jpg,Tomato___Late_blight,Strawberry___Leaf_scorch
+2026-12-09T02:21:10,artifacts\hitl_feedback\Corn_(maize)___healthy\20261209_022110_3b6293.jpg,Apple___healthy,Corn_(maize)___healthy
+2026-12-09T02:21:52,artifacts\hitl_feedback\Corn_(maize)___Common_rust_\20261209_022152_700061.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_
+2026-12-09T02:22:42,artifacts\hitl_feedback\Tomato___Tomato_Yellow_Leaf_Curl_Virus\20261209_022242_e001b4.jpg,Tomato___Late_blight,Tomato___Tomato_Yellow_Leaf_Curl_Virus
+2026-12-09T02:29:11,"artifacts\hitl_feedback\Pepper,_bell___Bacterial_spot\20261209_022911_d522f8.jpg","Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot"
+2026-12-09T02:29:25,"artifacts\hitl_feedback\Pepper,_bell___Bacterial_spot\20261209_022925_6d9d96.jpg","Pepper,_bell___healthy","Pepper,_bell___Bacterial_spot"
